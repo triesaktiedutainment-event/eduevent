@@ -79,9 +79,9 @@
         const SCRIPT_URL = 'URL_WEB_APP_ANDA';
         let myChart = null;
 
-        async function fetchData() {
-            const urlParams = new URLSearchParams(window.location.search);
-            const userKey = urlParams.get('key');
+       async function fetchData() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const userKey = urlParams.get('key');
 
             if (!userKey) {
                 document.getElementById('errorScreen').classList.remove('hidden');
